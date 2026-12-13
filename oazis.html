@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>OAZIS.LIVE — Minecraft сервер</title>
+<meta name="claude:search" content="Сайт Minecraft-сервера OAZIS.LIVE: главная с IP для подключения, раздел с соцсетями и донатом, частые вопросы (FAQ), свод правил сервера и ссылка на Discord. Тёмная янтарно-оранжевая тема. Похоже на лендинг игрового проекта.">
+<style>
+:root{color-scheme:dark;--bg:#120d05;--card:#1a1205;--card2:#241a08;--g:#FFA500;--t:#fff;--m:#b8aa8c;--b:#333;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-behavior:smooth;scroll-padding-top:calc(70px + env(safe-area-inset-top,0px))}
+*{margin:0;padding:0;box-sizing:inherit;font-family:system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+body{background:var(--bg);color:var(--t);line-height:1.5}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:#1a1205;z-index:20}
+a{color:inherit}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;background:#1a1205;border-bottom:2px solid var(--g)}
+.bar{max-width:1100px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px;flex-wrap:wrap}
+.logo{font-size:26px;font-weight:900;color:var(--g);letter-spacing:2px;text-decoration:none}.logo span{color:#fff}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav a{text-decoration:none;color:#ddd;padding:8px 12px;border-radius:8px;font-size:15px}
+nav a:hover{background:var(--g);color:#000}
+.btn{display:inline-block;background:var(--g);color:#000;border:0;padding:12px 22px;border-radius:10px;font-weight:800;font-size:16px;cursor:pointer;text-decoration:none}
+.btn:hover{background:#fff}
+.btn.d{background:#5865F2;color:#fff}.btn.d:hover{background:#4752c4}
+.hero{text-align:center;padding:70px 16px 60px;background:radial-gradient(ellipse at top,#3a2808 0,var(--bg) 70%)}
+.hero h1{font-size:clamp(40px,9vw,76px);font-weight:900;color:var(--g);letter-spacing:3px}.hero h1 span{color:#fff}
+.hero p{color:var(--m);font-size:18px;margin:10px 0 26px}
+.ip{display:inline-flex;gap:12px;align-items:center;background:var(--card2);border:1px solid var(--g);border-radius:12px;padding:10px 14px;flex-wrap:wrap;justify-content:center}
+.ip b{font-size:22px;letter-spacing:1px}
+#cp{color:var(--g);height:22px;margin-top:10px}
+.btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:18px}
+section{max-width:1100px;margin:auto;padding:46px 16px}
+h2{font-size:30px;color:var(--g);margin-bottom:6px}
+.sub{color:var(--m);margin-bottom:22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--b);border-radius:14px;padding:20px}
+.card h3{margin-bottom:6px}.card p{color:var(--m);font-size:15px}
+.ico{font-size:30px;margin-bottom:8px}
+.rank{text-align:center;transition:.2s}
+.rank:hover{transform:translateY(-4px);border-color:var(--g)}
+.rank h3{font-size:20px}
+.price{font-size:28px;font-weight:900;color:var(--g);margin:8px 0 14px}
+.rank.top{border-color:var(--g);box-shadow:0 0 18px #FFA50033}
+.rules .card{margin-bottom:16px}
+.rules h3{color:var(--g);margin-bottom:8px;font-size:20px}
+.r{border-bottom:1px solid var(--b);padding:10px 0;font-size:15px}.r:last-child{border:0}
+.r b{color:var(--g);margin-right:6px}
+.p{display:inline-block;margin-top:6px;font-size:13px;padding:4px 10px;border-radius:7px;background:#3a1212;color:#ff8a8a;border:1px solid #ff4444}
+.p.m{background:#2a2200;color:#ffdd55;border-color:#6b5a00}
+.step{counter-increment:s}.step::before{content:counter(s);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--g);color:#000;font-weight:900;margin-bottom:10px}
+footer{text-align:center;padding:26px 16px;color:#778;font-size:13px;border-top:1px solid var(--b)}
+.stats{max-width:1100px;margin:0 auto;padding:0 16px;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;transform:translateY(-24px)}
+.stats div{background:var(--card2);border:1px solid var(--g);border-radius:14px;padding:16px;text-align:center}
+.stats b{display:block;font-size:26px;color:var(--g)}.stats span{color:var(--m);font-size:14px}
+details{background:var(--card);border:1px solid var(--b);border-radius:12px;padding:14px 18px;margin-bottom:10px}
+details[open]{border-color:var(--g)}
+summary{cursor:pointer;font-weight:700;list-style:none}
+summary::before{content:"＋";color:var(--g);margin-right:10px}
+details[open] summary::before{content:"－"}
+details p{color:var(--m);margin-top:10px;font-size:15px}
+footer a{color:var(--g);text-decoration:none;margin:0 8px}
+</style>
+</head>
+<body>
+<header><div class="bar">
+<a class="logo" href="#top">OAZIS<span>.LIVE</span></a>
+<nav><a href="#about">О сервере</a><a href="#join">Как зайти</a><a href="#faq">FAQ</a><a href="#shop">Соцсети</a><a href="#rules">Правила</a><a href="https://discord.gg/6h5B3FbGS" target="_blank" rel="noopener">Discord</a><a href="https://www.tiktok.com/@andronic6223" target="_blank" rel="noopener">TikTok</a></nav>
+</div></header>
+
+<div class="hero" id="top">
+<h1>OAZIS<span>.LIVE</span></h1>
+<p>Minecraft Java сервер · Выживание · PvP</p>
+<div class="ip"><b>OAZIS.LIVE</b><button class="btn" id="cb" type="button">Копировать IP</button></div>
+<div id="cp"></div>
+<div class="btns"><a class="btn d" href="https://discord.gg/6h5B3FbGS" target="_blank" rel="noopener">💬 Наш Discord</a><a class="btn" style="background:#000;color:#fff;border:1px solid #FE2C55" href="https://www.tiktok.com/@andronic6223" target="_blank" rel="noopener">🎵 Наш TikTok</a><a class="btn" style="background:#FFC107" href="https://www.donationalerts.com/r/andronikskar" target="_blank" rel="noopener">💸 Поддержи сервер донатом</a></div>
+</div>
+
+<div class="stats"><div><b>24/7</b><span>Сервер онлайн</span></div><div><b>Java</b><span>Minecraft Java Edition</span></div><div><b>PvP</b><span>Выживание и сражения</span></div><div><b>Discord</b><span>Поддержка игроков</span></div></div>
+
+<section id="about">
+<h2>О сервере</h2><p class="sub">Живой сервер с активным комьюнити и честной администрацией.</p>
+<div class="grid">
+<div class="card"><div class="ico">⚔️</div><h3>Выживание и PvP</h3><p>Строй, добывай ресурсы и сражайся с другими игроками.</p></div>
+<div class="card"><div class="ico">🛡️</div><h3>Проверки на читы</h3><p>Модераторы следят за честной игрой. Читерам здесь не место.</p></div>
+<div class="card"><div class="ico">🏗️</div><h3>Свободное строительство</h3><p>Создавай базы и города — главное, чтобы без лагов.</p></div>
+<div class="card"><div class="ico">💬</div><h3>Поддержка в Discord</h3><p>Баги, вопросы и жалобы — пиши администрации.</p></div>
+</div></section>
+
+<section id="join">
+<h2>Как зайти</h2><p class="sub">Три простых шага.</p>
+<div class="grid" style="counter-reset:s">
+<div class="card step"><h3>Запусти Java Edition</h3><p>Нужен Minecraft Java Edition (не Bedrock).</p></div>
+<div class="card step"><h3>Добавь сервер</h3><p>Многопользовательская игра → Добавить сервер → введи <b style="color:#FFC107">OAZIS.LIVE</b></p></div>
+<div class="card step"><h3>Играй!</h3><p>Прочитай правила и вступай в Discord.</p></div>
+</div></section>
+
+<section id="shop">
+<h2>Соцсети</h2><p class="sub">Следи за новостями сервера.</p>
+<div class="card" style="border-color:var(--g)"><h3 style="color:#FFC107;font-size:20px">📱 Наши соцсети</h3><p style="margin:8px 0 14px">Новости сервера, видео и розыгрыши — подписывайся! TikTok: <b style="color:#fff">@andronic6223</b></p><a class="btn d" href="https://discord.gg/6h5B3FbGS" target="_blank" rel="noopener">💬 Discord</a> <a class="btn" style="background:#000;color:#fff;border:1px solid #FE2C55" href="https://www.tiktok.com/@andronic6223" target="_blank" rel="noopener">🎵 TikTok</a> <a class="btn" style="background:#FFC107" href="https://www.donationalerts.com/r/andronikskar" target="_blank" rel="noopener">💸 Поддержи сервер донатом</a></div>
+</section>
+
+<section id="faq">
+<h2>Частые вопросы</h2><p class="sub">Ответы на то, что спрашивают чаще всего.</p>
+<details><summary>Можно ли зайти с Bedrock / телефона?</summary><p>Нет, сервер работает только на Minecraft Java Edition.</p></details>
+<details><summary>Домен не открывается — что делать?</summary><p>Попробуй зайти по адресу <b>45.134.108.171:25825</b>. Если не помогло — напиши в Discord.</p></details>
+<details><summary>Я потерял вещи из-за бага сервера</summary><p>Напиши администрации в Discord и приложи видео или скриншот — поможем вернуть. За гриферство, кики и лаги вещи не возвращаются.</p></details>
+<details><summary>Меня вызвали на проверку</summary><p>Модератор может вызвать на проверку через AnyDesk или Discord. Отказ, а также очистка файлов или отключение устройств перед проверкой — нарушение правил.</p></details>
+<details><summary>Как сообщить о нарушителе или баге?</summary><p>Зайди в наш Discord и опиши ситуацию с доказательствами (видео, скриншот, ник игрока).</p></details>
+</section>
+
+<section id="rules" class="rules">
+<h2>Правила</h2><p class="sub">Незнание правил не освобождает от наказания.</p>
+<div id="rl"></div>
+</section>
+
+<footer><p style="margin-bottom:10px"><a href="#about">О сервере</a><a href="#join">Как зайти</a><a href="#faq">FAQ</a><a href="#rules">Правила</a><a href="https://discord.gg/6h5B3FbGS" target="_blank" rel="noopener">Discord</a><a href="https://www.tiktok.com/@andronic6223" target="_blank" rel="noopener">TikTok</a></p>OAZIS.LIVE © 2026 · Все права защищены · Не является продуктом Mojang</footer>
+
+<script>
+
+
+// [текст, наказание, тип m=мут]
+var R=[
+["📜 1. Общие положения",[
+["1.1","Незнание правил не освобождает от наказания."],
+["1.2","IP сервера: OAZIS.LIVE"],
+["1.3","Решение администрации не обсуждается. Администрация вправе выдавать наказания вне правил."],
+["1.4","Если потерял вещи из-за бага сервера — напиши администрации с доказательством (видео/скрин), поможем вернуть. За гриферство, кик, лаги вещи не возвращаем."],
+["1.5","Продажа, взломы, передачи аккаунтов, слив данных игроков, вред серверу, продажи за реальную валюту запрещены.","Бан 30 дней"]]],
+["🎮 2. Игровые правила",[
+["2.1","Запрещено использование багов.","Блокировка аккаунта навсегда"],
+["2.1.1","Запрещено распространять баги сервера.","Блокировка по IP навсегда"],
+["2.1.3","Запрещено во время PvP убегать в регион, где ENTRY / PVP отключено, а также в границу мира.","Блокировка на 3 часа"],
+["2.2","Запрещена передача / обмен / продажа / перенос аккаунта или ресурсов за реальные деньги.","Блокировка навсегда"],
+["2.3","Запрещено выдавать себя за персонал проекта.","Блокировка на 3 дня"],
+["2.4","Запрещено использование /fly в зоне PvP, а также подбирать вещи в /fly и /god.","Блокировка на 2 часа"],
+["2.5","Использование / хранение читов / софтов и разного ПО. Запрещено отключать устройства перед проверкой.","Блокировка на 20 дней"],
+["2.6","Признание в использовании читов.","Блокировка на 14 дней"],
+["2.6.1","Отказ / игнор / уклон от проверки на читы. Запрещено очищать файлы перед проверкой.","Блокировка навсегда"],
+["2.6.2","Использование / хранение Crystal Optimizer, Elytra Swap, ChestStealer, CleanCut и подобных модов.","Блокировка на 7 дней"],
+["2.7","Запрещена попытка взлома аккаунта.","Блокировка навсегда"],
+["2.8","Запрещено обманывать / вводить в заблуждение Команду Проекта.","Блокировка на 10 дней"],
+["2.8.1","Запрещено неуважительное отношение к Команде Проекта.","Блокировка на 1 час"],
+["2.9","Запрещена постройка ловушки ближе 20 блоков к варпу.","Блокировка на 1 день + снос ловушки. Повторно — снос территории и бан на 7 дней"],
+["2.9.1","Выход с варпа должен быть до 35 блоков. Запрещено спустя время закрывать варп.","/delwarp + блокировка на 1 час"],
+["2.10","Запрещено создавать любую помеху в god / fly.","Блокировка на 1 час"],
+["2.11","Запрещён обход бана любым способом. От 3 аккаунтов в бане.","Блокировка на 30 дней по IP"],
+["2.12","Запрещено игнорировать ставить ники администрации /realname.","Предупреждение, далее бан на 1 день"],
+["2.12.1","Запрещено создавать ники, похожие на ники администрации.","Блокировка навсегда"],
+["2.12.2","Запрещены ники с оскорблением / непристойными словами / названием других серверов.","Блокировка навсегда"],
+["2.12.3","Запрещено нарушать одно и то же правило 4 раза за неделю.","Блокировка по IP на 2 дня"]]],
+["🏗️ 3. Правила для построек",[
+["3.1","Запрещено строить сооружения, которые вызывают лаги.","Бан навсегда + снос постройки"],
+["3.2","Запрещено строить сооружения, намекающие на 18+ контент.","Бан на 7 дней + снос"],
+["3.3","Запрещено строить нацистскую символику.","Бан на 1 день + снос"],
+["3.4","Запрещено заливать постройки игроков и их дома.","Бан на 2 часа + снос. Повторно — бан на 1 день"]]],
+["💬 4. Чат",[
+["4.1","Флуд.","Сначала предупреждение, потом мут 10 мин","m"],
+["4.2","Капс и «!!!!!!».","Предупреждение, потом мут 10 мин","m"],
+["4.3","Оскорбления.","Мут 2 часа. Повторно — мут 1 день","m"],
+["4.4","Мат, аморальное поведение, 18+.","Мут 3 часа","m"],
+["4.6","Выпрашивание разбана.","Мут 1 час","m"],
+["4.8.2","Реклама сторонних проектов.","Бан навсегда"],
+["4.8.3","Реклама в ЛС.","Бан навсегда"],
+["4.8.4","Вредоносные ссылки.","Бан 14 дней"],
+["4.9","Оскорбление родителей.","Мут 5 дней","m"],
+["4.12","Оскорбление администрации.","Бан 10 дней"],
+["4.12.1","Оскорбление родных администрации.","Бан 20 дней"],
+["4.12.2","Шутки / рофлы в сторону администрации.","Бан 2 дня"]]],
+["🔍 6. Проверка",[
+["6.1","Модератор может вызвать на проверку через AnyDesk / Discord."],
+["6.2","Отказ от проверки.","Бан 30 дней"]]]
+];
+document.getElementById("rl").innerHTML=R.map(function(s){
+return '<div class="card"><h3>'+s[0]+'</h3>'+s[1].map(function(r){
+return '<div class="r"><b>'+r[0]+'</b>'+r[1]+(r[2]?'<br><span class="p'+(r[3]?' m':'')+'">'+r[2]+'</span>':'')+'</div>'}).join("")+'</div>'}).join("");
+
+document.getElementById("cb").onclick=function(){
+var m=document.getElementById("cp");
+function ok(){m.textContent="IP скопирован!";setTimeout(function(){m.textContent=""},2000)}
+try{navigator.clipboard.writeText("OAZIS.LIVE").then(ok,function(){m.textContent="Скопируй вручную: OAZIS.LIVE"})}
+catch(e){m.textContent="Скопируй вручную: OAZIS.LIVE"}
+};
+</script>
+</body>
+</html>
